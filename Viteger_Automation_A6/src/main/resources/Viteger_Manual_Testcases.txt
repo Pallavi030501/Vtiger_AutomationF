@@ -1,0 +1,46 @@
+Testcases Of Vtiger CRM Project
+-----------
+
+TC_VT_001 ====>Verify user is able to click on contacts link
+                  -open browser and enter URL
+                  -enter valid credentials
+                  -click on contacts link
+          Expected Result-->Contact page should be displayed
+
+TC_VT_002 ====>Verify user is able to create contact with mandatory fields
+                  -open browser and enter URL
+                  -enter valid credentials
+                  -click on contacts link
+                  -click on create contact icon(+)
+                  -Enter Last name
+                  -Click on save Button
+          Expected Result-->Contact should be created with last name
+
+TC_VT_011 ====>Verify user is able to click on organizations link
+                  -open browser and enter URL
+                  -enter valid credentials
+                  -click on organizations link
+          Expected Result-->Organizations page should be displayed
+
+TC_VT_012 ====>Verify user is able to create organization with mandatory fields
+                  -open browser and enter URL
+                  -enter valid credentials
+                  -click on organizations link
+                  -click on create organization icon(+)
+                  -Enter organization name
+                  -Click on save Button
+          Expected Result-->organization should be created with organization name
+
+TC_VT_013====>Verify user is able to create contact by adding organization field
+                  -open browser and enter URL
+                  -enter valid credentials
+                  -click on contacts link
+                  -click on create contact icon(+)
+                  -Enter Last name
+                  -Click on(+) icon of adding organization and select any organization
+                  -Click on save Button
+          Expected Result-->Contact should be created with organization name
+
+
+
+
